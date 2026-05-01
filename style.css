@@ -46,7 +46,7 @@ body {
     color: black;
     width: 10px;
     border-radius: 100px;
-    padding-inline: 20px;
+    /* padding-left: 200px; */
     align-items: center;
     gap: 10px;
 
@@ -97,8 +97,15 @@ body {
     padding-left: 120px;
 }
 
-
-
+.footer2{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    color: #C1BAB7;
+}
+.right2{
+    padding-right: 200px;
+}
 
 /* .align {
     display: flex;
