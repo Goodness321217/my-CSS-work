@@ -3,7 +3,7 @@ body {
     color: #ffffff;
     padding: 0px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    
+
 }
 
 .title {
@@ -20,28 +20,85 @@ body {
 }
 
 .navbaritem {
-    font-size: 30px;
+    font-size: 40px;
     color: #ffffff;
     padding-right: 30px;
-}
-
-.bodycontent {
-    padding: 200px;
-}
-
-#btn{
-    background-color: yellow; 
-    color: black;
-    border-radius: 30px;
-    padding: 10px 20px;
+    font-size: 20px;
     
 }
-.btn{
-    background-color: blue;
-    color: black;
-    border-radius: 30px;
-    padding: 10px 18px;
+
+.main{
+    padding-left: 400px;
+    padding-right: 430px;
+    padding-top: 150px;
+    
 }
+.section h1{
+      font-size: 50px;
+}
+.section p {
+    font-size: 25px;
+    margin-top: -20px;
+}
+
+.navbotton{
+    background-color: yellow;
+    color: black;
+    width: 10px;
+    border-radius: 100px;
+    padding-inline: 20px;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.button1{
+    width: 130px;
+    height: 40px;
+    border: 1px solid white;
+    padding-top: 10px;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 20px;
+    
+}
+.secbutton{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.moretopics{
+   border-bottom: 3px dotted white;
+
+}
+.section2{
+    margin-top: -140px;
+    font-family: Roboto, sans-serif;
+}
+.section2 h2{
+    font-size: 30px ;
+}
+.section2 span{
+    font-size: 22px ;
+   
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.right{
+   display: flex;
+   gap: 90px;
+   padding-right: 120px;
+   
+}
+.right2{
+    padding-left: 120px;
+}
+
+
+
 
 /* .align {
     display: flex;
